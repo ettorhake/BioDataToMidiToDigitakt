@@ -1,0 +1,39 @@
+# Biodata Sonification - Digitakt MK1
+
+## Fichiers Arduino
+*.ino
+*.hex
+*.bin
+
+# Bibliothèques locales
+libraries/
+
+# Fichiers IDE
+.vscode/
+.vs/
+
+# Fichiers Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers MacOS
+.DS_Store
+
+# Logs Arduino IDE
+*.log
+
+# Backups
+*.bak
+*~
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Ne pas ignorer les fichiers importants
+!README.md
+!LICENSE
+!*.md
+!*.ino
+!examples/
+!docs/

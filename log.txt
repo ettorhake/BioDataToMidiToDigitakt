@@ -1,0 +1,1973 @@
+Avg:264 Max:268 Min:260 StdDev:17.50 Delta:8 Seuil:10.67 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.73 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:132 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:12.01 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.31 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.14 Delta:8 Seuil:1.29 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.14 Delta:8 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:134 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:17.62 Delta:8 Seuil:10.74 -> pas de déclenchement
+Avg:265 Max:268 Min:264 StdDev:8.89 Delta:4 Seuil:5.39 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:136 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:11.94 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:264 StdDev:21.78 Delta:12 Seuil:13.15 -> pas de déclenchement
+Avg:266 Max:276 Min:260 StdDev:21.71 Delta:16 Seuil:13.19 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-CYCLIQUE] Count:138 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:260 StdDev:12.87 Delta:12 Seuil:7.85 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.71 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.77 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.14 Delta:8 Seuil:1.30 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:140 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:2.51 Delta:8 Seuil:1.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:142 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:276 Min:260 StdDev:21.71 Delta:16 Seuil:13.13 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-DELTA] -> CANAL 1
+LED TRIGGER - Canal:1 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:269 Max:272 Min:264 StdDev:9.20 Delta:8 Seuil:5.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:144 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.70 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:269 Max:272 Min:264 StdDev:15.46 Delta:8 Seuil:9.41 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:21.55 Delta:8 Seuil:13.01 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:146 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.97 -> pas de déclenchement
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.21 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:264 Max:268 Min:264 StdDev:17.44 Delta:4 Seuil:10.65 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:13.06 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.02 Delta:8 Seuil:5.48 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:148 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.35 Delta:8 Seuil:9.34 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:9.14 Delta:12 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:3.02 Delta:8 Seuil:1.83 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:150 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:17.68 Delta:8 Seuil:10.72 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.76 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:264 StdDev:17.82 Delta:12 Seuil:10.69 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:152 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:21.61 Delta:12 Seuil:13.04 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.84 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:154 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.78 Delta:8 Seuil:7.76 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.27 Delta:8 Seuil:9.26 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:12.95 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:12.95 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.58 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.14 Delta:8 Seuil:1.30 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:156 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:260 StdDev:2.51 Delta:8 Seuil:1.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.14 Delta:8 Seuil:1.30 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:158 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:2.51 Delta:8 Seuil:1.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:160 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.21 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.14 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.48 Delta:8 Seuil:11.86 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.56 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.95 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:162 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:9.27 Delta:12 Seuil:5.67 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:164 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:269 Max:276 Min:264 StdDev:20.06 Delta:12 Seuil:12.04 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:12.85 Delta:12 Seuil:7.84 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:269 Max:276 Min:264 StdDev:15.46 Delta:12 Seuil:9.41 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:166 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:3.38 Delta:12 Seuil:2.06 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:17.76 Delta:8 Seuil:10.70 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:21.61 Delta:12 Seuil:13.12 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.76 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.89 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:168 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:21.66 Delta:12 Seuil:13.10 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:170 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:17.62 Delta:8 Seuil:10.76 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.01 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:172 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:12.49 Delta:4 Seuil:7.60 -> pas de déclenchement
+Avg:266 Max:268 Min:260 StdDev:2.51 Delta:8 Seuil:1.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.02 Delta:8 Seuil:5.51 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:174 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.89 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.69 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.58 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.14 Delta:8 Seuil:1.31 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.80 Delta:12 Seuil:12.03 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:176 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.70 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:178 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:264 StdDev:12.96 Delta:12 Seuil:7.89 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:180 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+*** SENSIBILITÉ KNOB: 1012 LEDs: 5
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.17 -> pas de déclenchement
+Avg:268 Max:272 Min:264 StdDev:17.70 Delta:8 Seuil:10.68 -> pas de déclenchement
+Avg:268 Max:272 Min:264 StdDev:3.38 Delta:8 Seuil:2.04 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:19.74 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:267 Max:272 Min:260 StdDev:19.92 Delta:12 Seuil:12.05 -> pas de déclenchement
+Avg:268 Max:272 Min:260 StdDev:17.82 Delta:12 Seuil:10.85 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:182 -> CANAL 7
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:19.97 Delta:12 Seuil:12.18 -> pas de déclenchement
+Avg:268 Max:272 Min:260 StdDev:3.38 Delta:12 Seuil:2.06 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.35 Delta:8 Seuil:9.34 -> pas de déclenchement
+Avg:266 Max:268 Min:264 StdDev:17.55 Delta:4 Seuil:10.68 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:17.68 Delta:12 Seuil:10.65 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:184 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:2.51 Delta:8 Seuil:1.51 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.42 Delta:8 Seuil:9.29 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:17.62 Delta:8 Seuil:10.74 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:17.87 Delta:12 Seuil:10.83 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:186 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:12.49 Delta:4 Seuil:7.52 -> pas de déclenchement
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:267 Max:272 Min:264 StdDev:9.02 Delta:8 Seuil:5.47 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+*** SENSIBILITÉ KNOB: 1023 LEDs: 6
+Avg:266 Max:268 Min:260 StdDev:2.51 Delta:8 Seuil:1.50 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:188 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+*** SENSIBILITÉ KNOB: 1012 LEDs: 5
+Avg:267 Max:272 Min:264 StdDev:19.74 Delta:8 Seuil:12.11 -> pas de déclenchement
+Avg:267 Max:272 Min:264 StdDev:15.35 Delta:8 Seuil:9.34 -> pas de déclenchement
+Avg:267 Max:272 Min:264 StdDev:19.63 Delta:8 Seuil:11.95 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:9.27 Delta:12 Seuil:5.57 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:190 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.85 Delta:12 Seuil:7.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:192 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.77 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.22 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-CYCLIQUE] Count:194 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.70 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.76 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:196 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:268 Min:260 StdDev:2.93 Delta:8 Seuil:1.77 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.35 Delta:8 Seuil:9.30 -> pas de déclenchement
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:266 Max:268 Min:264 StdDev:12.49 Delta:4 Seuil:7.60 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:15.50 Delta:12 Seuil:9.41 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:198 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:19.80 Delta:12 Seuil:11.98 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:12.87 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.39 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:200 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:260 StdDev:12.96 Delta:12 Seuil:7.82 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:202 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.02 Delta:8 Seuil:5.47 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:2.51 Delta:8 Seuil:1.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:204 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.16 Delta:8 Seuil:9.19 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.83 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.85 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:264 StdDev:15.27 Delta:8 Seuil:9.24 -> pas de déclenchement
+*** SENSIBILITÉ KNOB: 1023 LEDs: 6
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.49 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:206 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:268 Max:276 Min:264 StdDev:21.73 Delta:12 Seuil:13.04 -> pas de déclenchement
+Avg:267 Max:272 Min:260 StdDev:9.39 Delta:12 Seuil:5.66 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.02 Delta:8 Seuil:5.41 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:208 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.02 Delta:8 Seuil:5.50 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:17.68 Delta:8 Seuil:10.70 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:21.55 Delta:8 Seuil:13.07 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:210 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:21.66 Delta:12 Seuil:13.18 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:19.69 Delta:8 Seuil:11.91 -> pas de déclenchement
+Avg:265 Max:268 Min:264 StdDev:19.57 Delta:4 Seuil:11.84 -> pas de déclenchement
+Avg:265 Max:268 Min:264 StdDev:19.57 Delta:4 Seuil:11.79 -> pas de déclenchement
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.22 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:12.67 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:212 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.35 Delta:8 Seuil:9.32 -> pas de déclenchement
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:11.94 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:21.57 Delta:8 Seuil:13.13 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:214 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.80 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:17.82 Delta:8 Seuil:10.85 -> pas de déclenchement
+Avg:267 Max:272 Min:260 StdDev:15.42 Delta:12 Seuil:9.25 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:216 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:264 StdDev:21.73 Delta:12 Seuil:13.14 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:17.62 Delta:8 Seuil:10.57 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.78 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:218 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.27 Delta:8 Seuil:5.64 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.27 Delta:8 Seuil:5.64 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:220 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.84 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:222 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.60 Delta:8 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.78 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:224 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:264 StdDev:12.78 Delta:12 Seuil:7.73 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.50 Delta:8 Seuil:10.67 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:226 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:260 StdDev:2.51 Delta:8 Seuil:1.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:228 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:9.14 Delta:12 Seuil:5.53 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:264 StdDev:12.87 Delta:12 Seuil:7.80 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:230 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.85 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.71 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:232 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:276 Min:264 StdDev:15.50 Delta:12 Seuil:9.34 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.01 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:234 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:15.35 Delta:12 Seuil:9.32 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:260 StdDev:17.82 Delta:12 Seuil:10.83 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:236 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.42 Delta:8 Seuil:7.54 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.24 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.09 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:238 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.68 Delta:12 Seuil:10.72 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:269 Max:276 Min:264 StdDev:9.57 Delta:12 Seuil:5.74 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:240 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:17.55 Delta:4 Seuil:10.62 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.65 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.69 Delta:8 Seuil:7.68 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:242 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:2.51 Delta:8 Seuil:1.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.83 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:12.99 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.81 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.62 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:244 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:21.61 Delta:12 Seuil:13.07 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.77 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.85 Delta:12 Seuil:7.81 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:246 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:3.02 Delta:8 Seuil:1.83 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.21 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-CYCLIQUE] Count:248 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:4 LEDs allumées:1
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.69 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:11.85 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:250 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:268 StdDev:21.51 Delta:4 Seuil:12.96 -> pas de déclenchement
+Avg:265 Max:268 Min:264 StdDev:15.20 Delta:4 Seuil:9.19 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.64 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.71 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.39 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:2.51 Delta:8 Seuil:1.51 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:252 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+*** SENSIBILITÉ KNOB: 1010 LEDs: 5
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.39 -> pas de déclenchement
+Avg:267 Max:272 Min:260 StdDev:9.27 Delta:12 Seuil:5.64 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:17.70 Delta:8 Seuil:10.77 -> pas de déclenchement
+Avg:267 Max:272 Min:264 StdDev:19.63 Delta:8 Seuil:11.95 -> pas de déclenchement
+*** SENSIBILITÉ KNOB: 1022 LEDs: 5
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:254 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:19.74 Delta:8 Seuil:11.99 -> pas de déclenchement
+Avg:267 Max:272 Min:264 StdDev:19.69 Delta:8 Seuil:12.08 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:17.68 Delta:12 Seuil:10.76 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.85 Delta:12 Seuil:7.76 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:256 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:21.61 Delta:12 Seuil:13.23 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:21.55 Delta:8 Seuil:13.14 -> pas de déclenchement
+Avg:266 Max:268 Min:264 StdDev:12.49 Delta:4 Seuil:7.59 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:17.68 Delta:12 Seuil:10.72 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.14 Delta:8 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:258 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.14 Delta:8 Seuil:5.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:3.30 Delta:12 Seuil:2.01 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:260 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.42 Delta:8 Seuil:9.35 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.72 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:264 Max:272 Min:260 StdDev:21.67 Delta:12 Seuil:13.19 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:262 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.70 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:19.74 Delta:8 Seuil:11.90 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.71 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:264 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:3.02 Delta:8 Seuil:1.83 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:12.03 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:263 Max:272 Min:260 StdDev:19.72 Delta:12 Seuil:11.95 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:266 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:9.39 Delta:12 Seuil:5.71 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.69 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:268 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.21 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.84 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:270 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.77 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:17.63 Delta:8 Seuil:10.67 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:21.61 Delta:8 Seuil:13.18 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:21.39 Delta:12 Seuil:12.92 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:272 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:264 StdDev:15.20 Delta:4 Seuil:9.16 -> pas de déclenchement
+Avg:264 Max:272 Min:260 StdDev:21.46 Delta:12 Seuil:12.98 -> pas de déclenchement
+Avg:263 Max:264 Min:260 StdDev:8.82 Delta:4 Seuil:5.36 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:1.51 Delta:8 Seuil:0.92 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:260 StdDev:2.51 Delta:8 Seuil:1.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:274 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.45 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:256 StdDev:3.63 Delta:16 Seuil:2.18 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-CYCLIQUE] Count:276 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.78 Delta:8 Seuil:7.78 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.93 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:278 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:19.92 Delta:12 Seuil:12.07 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:21.61 Delta:12 Seuil:13.04 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.61 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.97 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:13.11 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.45 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:280 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.85 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:282 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.22 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.71 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:284 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:9.51 Delta:12 Seuil:5.73 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+*** SENSIBILITÉ KNOB: 1011 LEDs: 5
+Avg:267 Max:272 Min:264 StdDev:15.35 Delta:8 Seuil:9.44 -> pas de déclenchement
+Avg:268 Max:272 Min:264 StdDev:12.51 Delta:8 Seuil:7.54 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:286 -> CANAL 7
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:17.62 Delta:8 Seuil:10.61 -> pas de déclenchement
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.22 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+*** SENSIBILITÉ KNOB: 1023 LEDs: 6
+Avg:266 Max:268 Min:260 StdDev:12.67 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:288 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.78 Delta:8 Seuil:7.75 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.81 Delta:12 Seuil:10.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:290 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:11.99 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:3.63 Delta:12 Seuil:2.18 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:292 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:268 Min:264 StdDev:8.89 Delta:4 Seuil:5.38 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.51 Delta:8 Seuil:12.99 -> pas de déclenchement
+Avg:265 Max:268 Min:264 StdDev:8.89 Delta:4 Seuil:5.44 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:19.69 Delta:8 Seuil:12.01 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:12.98 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.02 Delta:8 Seuil:5.49 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:294 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.91 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:3.30 Delta:12 Seuil:2.00 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:296 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.09 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.50 Delta:8 Seuil:10.59 -> pas de déclenchement
+Avg:263 Max:264 Min:260 StdDev:8.82 Delta:4 Seuil:5.39 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.48 Delta:8 Seuil:11.91 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:298 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.64 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.98 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.35 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:300 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.35 Delta:8 Seuil:9.21 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:15.42 Delta:12 Seuil:9.42 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:302 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:21.50 Delta:8 Seuil:13.11 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.70 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:268 Min:264 StdDev:8.89 Delta:4 Seuil:5.38 -> pas de déclenchement
+*** SENSIBILITÉ KNOB: 1012 LEDs: 5
+Avg:265 Max:272 Min:264 StdDev:19.63 Delta:8 Seuil:12.04 -> pas de déclenchement
+Avg:267 Max:272 Min:264 StdDev:9.02 Delta:8 Seuil:5.45 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:304 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.60 Delta:8 Seuil:7.69 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:306 -> CANAL 3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.74 Delta:12 Seuil:10.76 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.78 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:308 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:13.06 -> pas de déclenchement
+Avg:266 Max:268 Min:264 StdDev:12.49 Delta:4 Seuil:7.63 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.71 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:310 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:264 StdDev:19.57 Delta:4 Seuil:11.84 -> pas de déclenchement
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.98 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:312 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:19.63 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:265 Max:272 Min:264 StdDev:19.63 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.86 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.16 Delta:8 Seuil:9.21 -> pas de déclenchement
+Avg:262 Max:272 Min:260 StdDev:17.62 Delta:12 Seuil:10.61 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:276 Min:260 StdDev:9.51 Delta:16 Seuil:5.75 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-CYCLIQUE] Count:314 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.24 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.16 Delta:8 Seuil:9.17 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.82 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:17.62 Delta:12 Seuil:10.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:260 StdDev:4.28 Delta:16 Seuil:2.61 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-CYCLIQUE] Count:316 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:16 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.83 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:12.78 Delta:12 Seuil:7.72 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:318 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:19.74 Delta:8 Seuil:12.07 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:3.30 Delta:12 Seuil:2.01 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:21.50 Delta:8 Seuil:13.17 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:15.35 Delta:12 Seuil:9.25 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:320 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.78 Delta:8 Seuil:7.75 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.67 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:13.08 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.64 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:322 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.74 Delta:12 Seuil:10.82 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:19.69 Delta:8 Seuil:11.96 -> pas de déclenchement
+*** SENSIBILITÉ KNOB: 1023 LEDs: 6
+Avg:266 Max:268 Min:260 StdDev:2.93 Delta:8 Seuil:1.76 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:324 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:21.50 Delta:8 Seuil:13.03 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:3.30 Delta:12 Seuil:1.99 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:326 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.81 Delta:12 Seuil:10.88 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:268 Min:260 StdDev:12.58 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:328 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.78 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:268 Min:260 StdDev:12.58 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:330 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:2.00 Delta:4 Seuil:1.20 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:265 Max:272 Min:264 StdDev:19.63 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.27 Delta:8 Seuil:5.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:332 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.35 Delta:8 Seuil:9.36 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:15.42 Delta:8 Seuil:9.39 -> pas de déclenchement
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:264 Max:268 Min:260 StdDev:21.51 Delta:8 Seuil:12.91 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.66 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.93 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:21.29 Delta:4 Seuil:12.98 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:21.39 Delta:12 Seuil:13.10 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.27 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:263 Max:268 Min:256 StdDev:9.20 Delta:12 Seuil:5.60 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:19.74 Delta:8 Seuil:11.85 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:12.94 Delta:12 Seuil:7.86 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:334 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:21.50 Delta:8 Seuil:13.06 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.73 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.14 Delta:8 Seuil:5.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:336 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.95 -> pas de déclenchement
+Avg:264 Max:272 Min:260 StdDev:17.57 Delta:12 Seuil:10.54 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:3.38 Delta:8 Seuil:2.04 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:338 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:13.06 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.89 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:340 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:21.29 Delta:4 Seuil:12.96 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.27 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.93 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:21.29 Delta:4 Seuil:12.88 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.16 Delta:8 Seuil:9.15 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.50 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:264 StdDev:19.57 Delta:4 Seuil:11.89 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:342 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.09 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.48 Delta:8 Seuil:11.76 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.95 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.54 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.82 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.82 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:9.27 Delta:12 Seuil:5.56 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:344 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.27 Delta:8 Seuil:9.30 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:2.51 Delta:8 Seuil:1.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.93 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:346 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:21.61 Delta:8 Seuil:13.12 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:15.50 Delta:12 Seuil:9.43 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+*** SENSIBILITÉ KNOB: 1010 LEDs: 5
+Avg:267 Max:272 Min:260 StdDev:9.39 Delta:12 Seuil:5.78 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:348 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:268 Min:264 StdDev:19.57 Delta:4 Seuil:11.86 -> pas de déclenchement
+Avg:268 Max:272 Min:264 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+*** SENSIBILITÉ KNOB: 1022 LEDs: 5
+Avg:265 Max:272 Min:260 StdDev:15.42 Delta:12 Seuil:9.27 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:350 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:17.68 Delta:8 Seuil:10.72 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:17.81 Delta:12 Seuil:10.82 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.96 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:352 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:9.27 Delta:12 Seuil:5.66 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.50 Delta:8 Seuil:10.69 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.65 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.97 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.67 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.27 Delta:8 Seuil:5.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:354 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:12.11 -> pas de déclenchement
+Avg:264 Max:272 Min:260 StdDev:21.62 Delta:12 Seuil:13.03 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:9.14 Delta:12 Seuil:5.50 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:356 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.63 -> pas de déclenchement
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.67 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.20 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.66 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.43 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:358 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:264 StdDev:19.57 Delta:4 Seuil:11.86 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.22 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:12.92 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:360 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:13.07 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:21.45 Delta:12 Seuil:12.92 -> pas de déclenchement
+Avg:263 Max:272 Min:256 StdDev:19.77 Delta:16 Seuil:11.91 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-DELTA] -> CANAL 1
+LED TRIGGER - Canal:1 Delta:16 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.27 Delta:8 Seuil:5.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:362 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.33 -> pas de déclenchement
+Avg:263 Max:272 Min:260 StdDev:19.60 Delta:12 Seuil:12.00 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.85 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.47 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.62 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:13.08 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.69 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:364 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:15.42 Delta:12 Seuil:9.37 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.50 Delta:8 Seuil:9.43 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:19.86 Delta:12 Seuil:12.04 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.27 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:12.94 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.51 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.44 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:366 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.16 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.48 Delta:8 Seuil:11.79 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.37 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:15.35 Delta:12 Seuil:9.28 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:368 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:276 Min:260 StdDev:4.00 Delta:16 Seuil:2.42 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-DELTA] -> CANAL 1
+LED TRIGGER - Canal:1 Delta:16 LEDs allumées:6
+NOTE: 44 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.33 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:12.99 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:12.00 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:370 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:12.60 Delta:12 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.51 Delta:8 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:372 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.76 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:15.50 Delta:12 Seuil:9.36 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:374 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:12.94 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.42 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.61 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:376 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.51 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:378 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.62 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.50 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.50 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:380 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.51 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.53 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:17.55 Delta:12 Seuil:10.68 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:9.02 Delta:8 Seuil:5.44 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:382 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.77 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:21.61 Delta:12 Seuil:13.12 -> pas de déclenchement
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:12.04 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.51 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:384 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.06 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.69 -> pas de déclenchement
+Avg:263 Max:268 Min:256 StdDev:9.20 Delta:12 Seuil:5.59 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:276 Min:260 StdDev:21.71 Delta:16 Seuil:13.21 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-CYCLIQUE] Count:386 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:1.51 Delta:8 Seuil:0.92 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:388 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.53 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.20 Delta:8 Seuil:5.61 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:390 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.29 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.64 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:12.99 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.43 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.66 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.78 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.49 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:392 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.58 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.76 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.53 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:21.51 Delta:12 Seuil:13.01 -> pas de déclenchement
+Avg:264 Max:272 Min:260 StdDev:12.60 Delta:12 Seuil:7.61 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:394 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.35 Delta:8 Seuil:9.38 -> pas de déclenchement
+Avg:266 Max:268 Min:260 StdDev:2.51 Delta:8 Seuil:1.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.50 Delta:8 Seuil:10.59 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.86 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.51 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:396 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:12.58 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:398 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.58 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.31 Delta:8 Seuil:9.22 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.24 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.49 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.33 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.64 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.39 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.51 Delta:8 Seuil:13.07 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.76 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:400 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.14 Delta:8 Seuil:1.31 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.48 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.42 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:402 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:11.99 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:21.66 Delta:12 Seuil:13.29 -> pas de déclenchement
+Avg:266 Max:272 Min:256 StdDev:13.11 Delta:16 Seuil:8.01 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-CYCLIQUE] Count:404 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:406 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:12.58 Delta:12 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:12.69 Delta:8 Seuil:7.62 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:408 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.75 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:9.39 Delta:12 Seuil:5.67 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:410 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:2.00 Delta:4 Seuil:1.22 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 39 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.16 Delta:8 Seuil:9.23 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.49 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:13.10 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.16 Delta:8 Seuil:9.15 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.54 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.45 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:412 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:17.70 Delta:12 Seuil:10.75 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:21.50 Delta:8 Seuil:13.14 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.48 Delta:8 Seuil:11.74 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:17.55 Delta:12 Seuil:10.62 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:414 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:256 StdDev:12.94 Delta:16 Seuil:7.86 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-DELTA] -> CANAL 1
+LED TRIGGER - Canal:1 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.31 Delta:8 Seuil:9.36 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.64 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.54 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:21.39 Delta:12 Seuil:12.92 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:2.00 Delta:4 Seuil:1.20 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-CYCLIQUE] Count:416 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:4 LEDs allumées:1
+NOTE: 39 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.16 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.46 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:418 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.64 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.62 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.31 Delta:8 Seuil:9.24 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:420 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.72 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:12.92 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.64 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:2.00 Delta:4 Seuil:1.21 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-CYCLIQUE] Count:422 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:4 LEDs allumées:1
+NOTE: 39 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:17.55 Delta:12 Seuil:10.64 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:268 Max:272 Min:264 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:424 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 44 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.78 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.94 Delta:12 Seuil:10.89 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:426 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:12.58 Delta:12 Seuil:7.69 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.69 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:428 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.53 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.58 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.48 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:3.63 Delta:12 Seuil:2.18 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:19.97 Delta:12 Seuil:12.06 -> pas de déclenchement
+Avg:265 Max:272 Min:256 StdDev:9.51 Delta:16 Seuil:5.75 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-CYCLIQUE] Count:430 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:16 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.39 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:432 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:19.69 Delta:8 Seuil:11.84 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.44 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.70 Delta:8 Seuil:10.70 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.61 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:434 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.63 Delta:8 Seuil:10.77 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.31 Delta:8 Seuil:9.30 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:12.49 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:436 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:12.84 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:12.49 Delta:8 Seuil:7.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:438 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:12.88 -> pas de déclenchement
+Avg:264 Max:272 Min:260 StdDev:12.78 Delta:12 Seuil:7.75 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:18.00 Delta:12 Seuil:10.96 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:440 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.66 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.82 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:442 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.56 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.69 Delta:8 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:444 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:12.94 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:2.93 Delta:8 Seuil:1.76 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.62 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:446 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:256 StdDev:2.93 Delta:8 Seuil:1.78 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:15.50 Delta:12 Seuil:9.34 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:448 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:12.98 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:450 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.55 Delta:8 Seuil:10.72 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:2.00 Delta:4 Seuil:1.22 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-CYCLIQUE] Count:452 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 39 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:262 Max:268 Min:252 StdDev:17.74 Delta:16 Seuil:10.73 -> DÉCLENCHEMENT!
+DELTA=16 [PLANTE-DELTA] -> CANAL 1
+LED TRIGGER - Canal:1 Delta:16 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 535 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:264 StdDev:15.42 Delta:8 Seuil:9.39 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.02 Delta:8 Seuil:5.49 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:454 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:12.58 Delta:12 Seuil:7.69 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:456 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.79 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:2.51 Delta:8 Seuil:1.54 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:458 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.69 Delta:8 Seuil:7.71 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.55 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:13.05 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.58 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:2.51 Delta:8 Seuil:1.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:460 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:12.69 Delta:12 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:264 StdDev:17.62 Delta:8 Seuil:10.76 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.46 Delta:8 Seuil:13.04 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:21.29 Delta:4 Seuil:12.85 -> pas de déclenchement
+Avg:263 Max:268 Min:256 StdDev:15.31 Delta:12 Seuil:9.28 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:462 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:12.49 Delta:4 Seuil:7.60 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:464 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:12.58 Delta:12 Seuil:7.58 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:9.27 Delta:12 Seuil:5.61 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:466 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:17.55 Delta:12 Seuil:10.62 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:15.57 Delta:12 Seuil:9.50 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:468 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.58 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:21.45 Delta:12 Seuil:13.11 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.49 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:470 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:3.30 Delta:12 Seuil:2.00 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:15.64 Delta:12 Seuil:9.52 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:472 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.62 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:474 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:2.00 Delta:4 Seuil:1.22 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 39 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.49 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:476 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.42 Delta:8 Seuil:7.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:12.91 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.64 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:2.00 Delta:4 Seuil:1.21 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-CYCLIQUE] Count:478 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:4 LEDs allumées:1
+NOTE: 39 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:21.57 Delta:12 Seuil:13.07 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.85 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:2.51 Delta:8 Seuil:1.50 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:480 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.66 Delta:8 Seuil:12.01 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.58 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.60 Delta:8 Seuil:11.86 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.44 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:482 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.51 Delta:8 Seuil:13.09 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.39 Delta:8 Seuil:12.92 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:12.67 Delta:12 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:4.21 Delta:12 Seuil:2.54 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:484 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:264 Min:256 StdDev:2.51 Delta:8 Seuil:1.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:3.38 Delta:8 Seuil:2.06 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:486 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:12.58 Delta:12 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:11.97 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:488 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.55 Delta:8 Seuil:10.64 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.85 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:2.51 Delta:8 Seuil:1.54 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:490 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:256 StdDev:2.51 Delta:8 Seuil:1.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.69 Delta:8 Seuil:7.71 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:492 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.68 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:2.51 Delta:8 Seuil:1.51 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:494 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.55 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:9.14 Delta:12 Seuil:5.55 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:496 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:268 Min:264 StdDev:17.55 Delta:4 Seuil:10.72 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:12.95 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.56 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:17.48 Delta:8 Seuil:10.53 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.55 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.67 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.39 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:256 StdDev:15.31 Delta:12 Seuil:9.21 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:498 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:2.93 Delta:12 Seuil:1.77 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:13.07 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:3.30 Delta:12 Seuil:1.99 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:500 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:267 Max:272 Min:260 StdDev:9.51 Delta:12 Seuil:5.75 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:9.20 Delta:8 Seuil:5.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:502 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:264 StdDev:21.35 Delta:4 Seuil:12.97 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.60 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.54 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:9.08 Delta:8 Seuil:5.53 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.77 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:8.95 Delta:8 Seuil:5.40 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:504 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.92 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.25 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:12.49 Delta:8 Seuil:7.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:506 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:261 Max:268 Min:256 StdDev:19.54 Delta:12 Seuil:11.85 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.81 Delta:12 Seuil:10.69 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:508 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:261 Max:264 Min:256 StdDev:19.48 Delta:8 Seuil:11.79 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:21.51 Delta:12 Seuil:13.07 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:12.58 Delta:12 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:510 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+*** SENSIBILITÉ KNOB: 1011 LEDs: 5
+Avg:266 Max:272 Min:260 StdDev:13.11 Delta:12 Seuil:8.06 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.87 Delta:12 Seuil:10.92 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:512 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:19.63 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.69 Delta:8 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:264 Min:260 StdDev:15.09 Delta:4 Seuil:9.16 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.83 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:514 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.41 Delta:8 Seuil:12.95 -> pas de déclenchement
+*** SENSIBILITÉ KNOB: 1023 LEDs: 6
+Avg:263 Max:268 Min:256 StdDev:9.20 Delta:12 Seuil:5.52 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:11.84 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:516 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.67 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.76 Delta:12 Seuil:7.78 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:518 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.57 Delta:8 Seuil:13.10 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:15.35 Delta:8 Seuil:9.27 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.81 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:3.02 Delta:12 Seuil:1.84 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:520 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.18 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.87 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:522 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.75 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.89 -> pas de déclenchement
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:264 Max:268 Min:260 StdDev:17.57 Delta:8 Seuil:10.73 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:12.86 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:12.99 -> pas de déclenchement
+Avg:261 Max:268 Min:256 StdDev:15.31 Delta:12 Seuil:9.26 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.74 Delta:12 Seuil:12.02 -> pas de déclenchement
+Avg:264 Max:268 Min:256 StdDev:3.38 Delta:12 Seuil:2.05 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:524 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.69 Delta:12 Seuil:12.01 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:9.14 Delta:8 Seuil:5.49 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+*** SENSIBILITÉ KNOB: 1012 LEDs: 5
+Avg:264 Max:272 Min:260 StdDev:3.38 Delta:12 Seuil:2.07 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:526 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:19.80 Delta:12 Seuil:12.08 -> pas de déclenchement
+Avg:266 Max:272 Min:260 StdDev:3.30 Delta:12 Seuil:2.00 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:256 StdDev:21.62 Delta:12 Seuil:13.19 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.89 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.52 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:528 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.51 Delta:8 Seuil:13.09 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:19.54 Delta:8 Seuil:11.89 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:3.02 Delta:8 Seuil:1.84 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:2.14 Delta:8 Seuil:1.30 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:530 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:17.70 Delta:12 Seuil:10.68 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:532 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:256 StdDev:19.66 Delta:12 Seuil:11.94 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:534 -> CANAL 7
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:263 Max:268 Min:260 StdDev:19.66 Delta:8 Seuil:11.99 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:21.29 Delta:4 Seuil:12.96 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.69 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:12.40 Delta:4 Seuil:7.55 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.60 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:21.51 Delta:8 Seuil:12.99 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:17.48 Delta:8 Seuil:10.56 -> pas de déclenchement
+Avg:262 Max:268 Min:260 StdDev:12.49 Delta:8 Seuil:7.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:536 -> CANAL 1
+LED TRIGGER - Canal:1 Delta:8 LEDs allumées:3
+NOTE: 39 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:12.69 Delta:8 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+LED TRIGGER - Canal:3 Delta:8 LEDs allumées:3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:262 Max:264 Min:260 StdDev:17.42 Delta:4 Seuil:10.56 -> pas de déclenchement
+Avg:261 Max:268 Min:256 StdDev:19.54 Delta:12 Seuil:11.92 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:538 -> CANAL 3
+LED TRIGGER - Canal:3 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:12.67 Delta:12 Seuil:7.65 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:12.76 Delta:12 Seuil:7.80 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:540 -> CANAL 5
+LED TRIGGER - Canal:5 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+*** SENSIBILITÉ KNOB: 1023 LEDs: 6
+Avg:265 Max:268 Min:264 StdDev:19.57 Delta:4 Seuil:11.74 -> pas de déclenchement
+Avg:266 Max:272 Min:264 StdDev:12.58 Delta:8 Seuil:7.63 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:272 Min:260 StdDev:21.51 Delta:12 Seuil:13.09 -> pas de déclenchement
+Avg:265 Max:268 Min:260 StdDev:15.27 Delta:8 Seuil:9.35 -> pas de déclenchement
+Avg:264 Max:268 Min:256 StdDev:21.67 Delta:12 Seuil:13.14 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.60 Delta:8 Seuil:7.66 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:542 -> CANAL 7
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:15.50 Delta:12 Seuil:9.39 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:272 Min:260 StdDev:15.35 Delta:12 Seuil:9.28 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:544 -> CANAL 1
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:265 Max:268 Min:260 StdDev:9.02 Delta:8 Seuil:5.41 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-DELTA] -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:264 Max:268 Min:260 StdDev:17.50 Delta:8 Seuil:10.59 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:12.51 Delta:8 Seuil:7.57 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:546 -> CANAL 3
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+Avg:263 Max:268 Min:256 StdDev:15.39 Delta:12 Seuil:9.31 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:260 StdDev:21.34 Delta:8 Seuil:13.02 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.25 -> pas de déclenchement
+Avg:264 Max:268 Min:260 StdDev:2.62 Delta:8 Seuil:1.59 -> DÉCLENCHEMENT!
+DELTA=8 [PLANTE-CYCLIQUE] Count:548 -> CANAL 5
+NOTE: 41 VEL: 85 (FIX) DUR: 383 [PLANTE] CC74: 68 CC4: 85
+*** RETOUR AFFICHAGE ACTIVITÉ BIODATA ***
+Avg:263 Max:264 Min:260 StdDev:8.82 Delta:4 Seuil:5.36 -> pas de déclenchement
+Avg:263 Max:268 Min:260 StdDev:15.24 Delta:8 Seuil:9.24 -> pas de déclenchement
+Avg:262 Max:268 Min:256 StdDev:12.67 Delta:12 Seuil:7.71 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-DELTA] -> CANAL 2
+LED TRIGGER - Canal:2 Delta:12 LEDs allumées:6
+NOTE: 39 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:266 Max:272 Min:260 StdDev:17.68 Delta:12 Seuil:10.63 -> DÉCLENCHEMENT!
+DELTA=12 [PLANTE-CYCLIQUE] Count:550 -> CANAL 7
+LED TRIGGER - Canal:7 Delta:12 LEDs allumées:6
+NOTE: 41 VEL: 85 (FIX) DUR: 459 [PLANTE] CC74: 127 CC4: 85
+Avg:262 Max:268 Min:256 StdDev:21.39 Delta:12 Seuil:13.07 -> pas de déclenchement
+Avg:261 Max:264 Min:260 StdDev:8.82 Delta:4 Seuil:5.35 -> pas de déclenchement
+Avg:261 Max:264 Min:260 StdDev:15.09 Delta:4 Seuil:9.13 -> pas de déclenchement
+Avg:262 Max:264 Min:260 StdDev:2.00 Delta:4 Seuil:1.21 -> DÉCLENCHEMENT!
+DELTA=4 [PLANTE-DELTA] -> CANAL 5
+LED TRIGGER - Canal:5 Delta:4 LEDs allumées:1
+NOTE: 39 VEL: 85 (FIX) DUR: 307 [PLANTE] CC74: 10 CC4: 85
+Avg:263 Max:268 Min:260 StdDev:15.31 Delta:8 Seuil:9.19 -> pas de déclenchement
+Avg:261 Max:264 Min:256 StdDev:15.16 Delta:8 Seuil:9.23 -> pas de déclenchement
+Avg:262 Max:264 Min:256 StdDev:2.51 Delta:8 Seuil:1.52 -> DÉCLENCHEMENT!
