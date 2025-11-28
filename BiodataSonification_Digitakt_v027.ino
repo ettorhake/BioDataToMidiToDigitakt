@@ -9,7 +9,7 @@ Channel selection is based on detection sensitivity for diverse sound layering.
 
 Adaptations pour Digitakt MK1:
 - Répartition intelligente sur 8 canaux MIDI selon intensité de détection
-- CC 82 (Filter Cutoff) pour contrôle expressif
+- CC 74 (Filter Cutoff) pour contrôle expressif
 - Vélocités optimisées pour échantillonnage
 - Contrôle de sensibilité en temps réel avec potentiomètre
 - Debug mode pour calibrage
@@ -36,15 +36,15 @@ const byte interruptPin = INT0; //galvanometer input
 const byte knobPin = A0; //knob analog input - CONTRÔLE SENSIBILITÉ
 const byte buttonPin = A1; //button for reset sensitivity
 
-const byte samplesize = 15; //set sample array size (augmenté pour plus de stabilité)
+const byte samplesize = 5; //set sample array size (augmenté pour plus de stabilité)
 const byte analysize = samplesize - 1;  //trim for analysis array
 
 // *** CONFIGURATION DIGITAKT MK1 ***
 const byte polyphony = 8; //8 voix pour 8 pistes Digitakt
 const byte digitaktChannels = 8; // 8 canaux MIDI (1-8)
-int noteMin = 36; // C2 - Note minimum pour samples de batterie
-int noteMax = 96; // C7 - Note maximum pour mélodies
-byte controlNumber = 82; // CC 82 = Filter Cutoff (standard MIDI)
+int noteMin = 0; // C2 - Note minimum pour samples de batterie
+int noteMax = 120; // C7 - Note maximum pour mélodies
+byte controlNumber = 82; // CC 82 = Filter Cutoff (standard Digitakt)
 byte velocityCC = 4;     // CC 4 = Vélocité pour caractère supplémentaire
 byte controlVoltage = 0; //pas de CV pour Digitakt (MIDI seulement)
 long batteryLimit = 3000; //voltage check minimum
@@ -57,7 +57,8 @@ byte checkBat = 1;
 int channelRangesHuman[8] = {5000, 2000, 1200, 800, 600, 450, 350, 250}; // Répartition calibrée corps humain
 
 // Mode 1: PLANTES - Seuils ultra-serrés pour forcer tous les canaux (deltas 4-12)
-int channelRangesPlant[8] = {18, 15, 12, 10, 8, 6, 5, 4}; // Distribution basée sur plage réelle 4-20+
+int channelRangesPlant[8] = {12, 11, 10, 9, 8, 7, 6, 5};
+
 
 // Pointeur vers les ranges actifs (sera défini selon detectionMode)
 int *channelRanges;
@@ -101,7 +102,7 @@ typedef struct _MIDImessage { //build structure for Note and Control MIDImessage
 MIDImessage;
 MIDImessage noteArray[polyphony]; //manage MIDImessage data as an array with size polyphony
 int noteIndex = 0;
-MIDImessage controlMessage; //manage CC 82 (Filter Cutoff) control message
+MIDImessage controlMessage; //manage CC 74 (Filter Cutoff) control message
 
 // *** VARIABLES DE CONFIGURATION DIRECTE ***
 byte debugMode = 0; // 1 = debug actif, 0 = MIDI actif
@@ -150,7 +151,7 @@ void setup()
     Serial.begin(31250);  // Mode MIDI pour Digitakt
   }
   
-  controlMessage.value = 64;  // CC 82 initial au centre
+  controlMessage.value = 64;  // CC 74 initial au centre
   //MIDIpanic(); //don't panic unless necessary
   checkBattery(); // shut off lightshow if power is too low
   if(noteLEDs) bootLightshow(); //light show on boot
@@ -173,82 +174,25 @@ void loop()
 }
 
 // *** FONCTION SÉLECTION CANAL DIGITAKT ***
-// DISTRIBUTION INTELLIGENTE basée sur les VRAIES valeurs observées du capteur
+// Distribution optimisée par INTERVALLES pour garantir tous les canaux 1-8
 int selectDigitaktChannel(int delta) {
-  if(detectionMode == 1) {  // Mode PLANTES - Distribution intelligente selon valeurs réelles
-    static int lastChannel = 0; // Pour éviter répétitions
-    
-    // *** PLAGES CALCULÉES à partir des données LOG réelles ***
-    // Delta observés: 4, 8 (majorité), 12, 16 (rare)
-    // Répartition équitable forcée sur 8 canaux
-    
-    int selectedChannel;
-    
-    if(delta <= 4) {
-      // Delta 4 : Canaux 1 et 2 (très faibles signaux)
-      selectedChannel = (delta % 2 == 0) ? 1 : 2;
-    }
-    else if(delta <= 6) {
-      // Delta 5-6 : Canaux 3 et 4 (signaux faibles)  
-      selectedChannel = (delta % 2 == 0) ? 3 : 4;
-    }
-    else if(delta <= 8) {
-      // Delta 7-8 : Canaux 1,3,5,7 (répartition cyclique des signaux normaux)
-      // C'est la majorité des cas - on étale sur canaux impairs
-      static int delta8Counter = 0;
-      delta8Counter++;
-      int channels8[] = {1, 3, 5, 7}; // Canaux impairs
-      selectedChannel = channels8[delta8Counter % 4];
-    }
-    else if(delta <= 10) {
-      // Delta 9-10 : Canaux 2 et 6 (signaux moyens-forts)
-      selectedChannel = (delta % 2 == 0) ? 2 : 6;
-    }
-    else if(delta <= 12) {
-      // Delta 11-12 : Canaux 2,4,6,8 (répartition cyclique des signaux forts)
-      static int delta12Counter = 0;
-      delta12Counter++;
-      int channels12[] = {2, 4, 6, 8}; // Canaux pairs
-      selectedChannel = channels12[delta12Counter % 4];
-    }
-    else if(delta <= 16) {
-      // Delta 13-16 : Canaux 7 et 8 (signaux très forts - rares)
-      selectedChannel = (delta % 2 == 0) ? 7 : 8;
-    }
-    else {
-      // Delta >16 : Canal 8 (signaux exceptionnels)
-      selectedChannel = 8;
-    }
-    
-    // *** ANTI-RÉPÉTITION : Éviter le même canal consécutif ***
-    if(selectedChannel == lastChannel) {
-      selectedChannel = (selectedChannel % 8) + 1; // Canal suivant
-    }
-    lastChannel = selectedChannel;
-    
-    if(debugMode) {
-      Serial.print("DELTA=");
-      Serial.print(delta);
-      Serial.print(" [PLANTE-ÉQUILIBRÉ] -> CANAL ");
-      Serial.println(selectedChannel);
-    }
-    
-    return selectedChannel;
-  } 
-  else {  // Mode HUMAIN - logique normale
-    for(int i = 0; i < 8; i++) {
-      if(delta >= channelRanges[i]) {
-        if(debugMode) {
-          Serial.print("DELTA=");
-          Serial.print(delta);
-          Serial.print(" [HUMAIN] -> CANAL ");
-          Serial.println(i + 1);
-        }
-        return i + 1;
-      }
-    }
-    return 8; // Fallback
+  // Utilise les bornes réelles du log pour la répartition
+  int deltaMin = 48;   // delta minimum observé
+  int deltaMax = 296;  // delta maximum observé
+  // Clamp delta dans la plage
+  delta = constrain(delta, deltaMin, deltaMax);
+  // Découper la plage en 8 tranches égales
+  int range = deltaMax - deltaMin + 1;
+  int step = range / digitaktChannels;
+  int channel = ((delta - deltaMin) / step) + 1;
+  channel = constrain(channel, 1, digitaktChannels);
+  if(debugMode) {
+    Serial.print("DELTA=");
+    Serial.print(delta);
+    Serial.print(" -> CANAL ");
+    Serial.println(channel);
   }
+  return channel;
 }
 
 void setNote(int value, int velocity, long duration, int notechannel)
@@ -286,7 +230,7 @@ void setControl(int type, int value, int velocity, long duration)
 
 void checkControl()
 {
-  //smooth slide transition for CC 82
+  //smooth slide transition for CC 74
   signed int distance = controlMessage.velocity - controlMessage.value; 
   if(distance != 0) {
     if(currentMillis > controlMessage.duration) {
@@ -298,11 +242,11 @@ void checkControl()
         controlMessage.value -= 1; 
       }
       
-      // Limiter CC 82 entre 0 et 127
+      // Limiter CC 74 entre 0 et 127
       if(controlMessage.value > 127) controlMessage.value = 127;
       if(controlMessage.value < 0) controlMessage.value = 0;
       
-      // Envoi CC 82 (Filter Cutoff) sur canal 1 Digitakt
+      // Envoi CC 74 (Filter Cutoff) sur canal 1 Digitakt
       if(!debugMode) {
         midiSerial(176, 1, controlNumber, controlMessage.value); 
       }
@@ -347,18 +291,11 @@ void midiSerial(int type, int channel, int data1, int data2) {
   data1 &= 0x7F;  //remove MSBs
   data2 &= 0x7F;  
   
-  // Validation des paramètres MIDI
-  if(channel < 1 || channel > 16) {
-    sei(); //re-enable interrupts
-    return; // Canal MIDI invalide
-  }
-  
   byte statusbyte = (type | ((channel-1) & 0x0F));
   
   Serial.write(statusbyte);
   Serial.write(data1);
   Serial.write(data2);
-  Serial.flush(); // Forcer l'envoi immédiat des données MIDI
   sei(); //enable interrupts
 }
 
@@ -630,6 +567,12 @@ void analyzeSample()
     
     // *** DEBUG - Affichage des valeurs brutes ***
     if(debugMode) {
+      Serial.print("Samples: [");
+      for(byte i=0; i<samplesize; i++) {
+        Serial.print(samples[i]);
+        if(i < samplesize-1) Serial.print(", ");
+      }
+      Serial.println("]");
       Serial.print("Avg:");
       Serial.print(averg);
       Serial.print(" Max:");
@@ -700,25 +643,12 @@ void analyzeSample()
       
       // *** DÉCLENCHER LEDS ACTIVITÉ BIODATA ***
       triggerChannelLEDs(digitaktChannel, delta);
-      
-      // *** DEBUG TEMPORAIRE MODE MIDI - Flash LED pour confirmer trigger ***
-      if(!debugMode && noteLEDs) {
-        // En mode MIDI, faire flasher une LED pour confirmer l'activité
-        leds[0].fade(255, 20); // Flash rapide LED 0
-        delay(1);
-        leds[0].fade(0, 50);
-      }
   
       // *** CONTRÔLE CC 82 (FILTER CUTOFF) ***
       // CC 82 basé sur delta, adapté selon le mode détection
-      int targetFilter;
-      if(detectionMode == 0) {
-        // Mode HUMAIN : delta 200-5000
-        targetFilter = map(constrain(delta, 200, 5000), 200, 5000, 10, 127);
-      } else {
-        // Mode PLANTES : delta 4-12
-        targetFilter = map(constrain(delta, 4, 12), 4, 12, 10, 127);
-      }
+      int deltaMin = 48;   // delta minimum observé
+      int deltaMax = 296;  // delta maximum observé
+      int targetFilter = map(constrain(delta, deltaMin, deltaMax), deltaMin, deltaMax, 10, 127);
       
       // Envoi CC selon le mode sélectionné
       if(!debugMode) {
@@ -790,7 +720,7 @@ int scaleNote(int note, int scale[], int root) {
 // - Adaptation complète pour Elektron Digitakt MK1
 // - Répartition intelligente sur 8 canaux MIDI selon intensité
 // - Mode DEBUG/MIDI commutable (variable debugMode)
-// - CC 82 = Filter Cutoff sur canal 1
+// - CC 74 = Filter Cutoff sur canal 1
 // - Gamme Chromatique par défaut (toutes les notes)
 // - Range notes 36-96 (C2-C7, optimal pour Digitakt)
 // - Contrôle sensibilité potentiomètre A0 + bouton reset A1
